@@ -1,0 +1,3 @@
+import * as React from "react";import { cn } from "@/lib/utils";
+export function Input(props:React.InputHTMLAttributes<HTMLInputElement>){return <input {...props} className={cn("w-full rounded-2xl border border-border bg-card px-4 py-3 text-sm outline-none transition placeholder:text-slate-500 focus:ring-2 focus:ring-primary/40",props.className)}/>}
+export function Textarea(props:React.TextareaHTMLAttributes<HTMLTextAreaElement>){return <textarea {...props} className={cn("min-h-32 w-full rounded-2xl border border-border bg-card px-4 py-3 text-sm outline-none transition placeholder:text-slate-500 focus:ring-2 focus:ring-primary/40",props.className)}/>}

@@ -1,0 +1,3 @@
+import Link from "next/link";import { BarChart3, Folder, PlusCircle, Sparkles } from "lucide-react";
+const items=[['/dashboard','Dashboard',BarChart3],['/create','Create',PlusCircle],['/saved','Saved',Folder],['/about','Product',Sparkles]] as const;
+export function Sidebar(){return <aside className="hidden min-h-[calc(100vh-73px)] w-64 border-r border-border/60 p-4 md:block">{items.map(([href,label,Icon])=><Link key={href} href={href} className="mb-2 flex items-center gap-3 rounded-2xl px-4 py-3 text-sm text-slate-400 hover:bg-muted hover:text-foreground"><Icon size={17}/>{label}</Link>)}</aside>}
